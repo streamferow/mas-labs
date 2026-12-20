@@ -1,0 +1,2570 @@
+[
+  {
+    "case": 1,
+    "mode": "independent",
+    "truth": "D",
+    "votes": "BCDD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 644,
+    "usd": 8.4365e-05,
+    "seconds": 5.7377,
+    "parallel": 1.8962,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "C",
+      "D",
+      "D"
+    ]
+  },
+  {
+    "case": 1,
+    "mode": "sparse",
+    "truth": "D",
+    "votes": "DDDD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2249,
+    "usd": 0.000270188,
+    "seconds": 16.1887,
+    "parallel": 6.1134,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        0
+      ],
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        2,
+        1
+      ]
+    },
+    "initial": [
+      "B",
+      "C",
+      "D",
+      "D"
+    ]
+  },
+  {
+    "case": 1,
+    "mode": "full",
+    "truth": "D",
+    "votes": "DDDB",
+    "answer": "D",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2592,
+    "usd": 0.00032612,
+    "seconds": 19.1919,
+    "parallel": 6.8975,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "C",
+      "D",
+      "D"
+    ]
+  },
+  {
+    "case": 2,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "BDCB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 631,
+    "usd": 7.451e-05,
+    "seconds": 5.645,
+    "parallel": 1.695,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "D",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "case": 2,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "BCBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2185,
+    "usd": 0.000255058,
+    "seconds": 14.9837,
+    "parallel": 4.8939,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        3
+      ],
+      "1": [
+        0,
+        2
+      ],
+      "2": [
+        1,
+        3
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "D",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "case": 2,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BBBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2532,
+    "usd": 0.000301565,
+    "seconds": 16.5486,
+    "parallel": 5.5069,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "D",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "case": 3,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "ACDB",
+    "answer": "C",
+    "correct": 0,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 649,
+    "usd": 7.948e-05,
+    "seconds": 5.4644,
+    "parallel": 1.758,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 3,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "BDDA",
+    "answer": "D",
+    "correct": 0,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2231,
+    "usd": 0.000279685,
+    "seconds": 14.584,
+    "parallel": 5.9793,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "initial": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 3,
+    "mode": "full",
+    "truth": "A",
+    "votes": "DADA",
+    "answer": "D",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2647,
+    "usd": 0.00030154,
+    "seconds": 14.3343,
+    "parallel": 5.994,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 4,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "ABBD",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 669,
+    "usd": 8.3404e-05,
+    "seconds": 5.3694,
+    "parallel": 1.5766,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "A",
+      "B",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "case": 4,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "DBBA",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2375,
+    "usd": 0.000256979,
+    "seconds": 17.5719,
+    "parallel": 6.9734,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        3
+      ],
+      "1": [
+        2,
+        0
+      ],
+      "2": [
+        1,
+        0
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "initial": [
+      "A",
+      "B",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "case": 4,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BADB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2544,
+    "usd": 0.000286634,
+    "seconds": 14.9888,
+    "parallel": 6.558,
+    "changed": 4,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "A",
+      "B",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "case": 5,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "BCDB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 661,
+    "usd": 8.6485e-05,
+    "seconds": 5.4163,
+    "parallel": 1.9833,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "C",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 5,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "BCBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2443,
+    "usd": 0.000293975,
+    "seconds": 22.5762,
+    "parallel": 11.9796,
+    "changed": 1,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        3
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "C",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 5,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BBDB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2601,
+    "usd": 0.00033746,
+    "seconds": 14.9798,
+    "parallel": 7.0018,
+    "changed": 1,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "C",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 6,
+    "mode": "independent",
+    "truth": "D",
+    "votes": "DCAA",
+    "answer": "A",
+    "correct": 0,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 654,
+    "usd": 8.8025e-05,
+    "seconds": 4.5678,
+    "parallel": 1.4593,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "D",
+      "C",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 6,
+    "mode": "sparse",
+    "truth": "D",
+    "votes": "ADAD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2200,
+    "usd": 0.000248515,
+    "seconds": 16.3985,
+    "parallel": 7.2256,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        3
+      ],
+      "1": [
+        0,
+        3
+      ],
+      "2": [
+        1,
+        0
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "initial": [
+      "D",
+      "C",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 6,
+    "mode": "full",
+    "truth": "D",
+    "votes": "DDAD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2616,
+    "usd": 0.00029577,
+    "seconds": 18.1349,
+    "parallel": 11.5863,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "D",
+      "C",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 7,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "CBAB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 663,
+    "usd": 8.204e-05,
+    "seconds": 4.9086,
+    "parallel": 1.6062,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "C",
+      "B",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 7,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "BBBC",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2182,
+    "usd": 0.00025752,
+    "seconds": 12.8024,
+    "parallel": 5.572,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        3
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        0,
+        3
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "initial": [
+      "C",
+      "B",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 7,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BBBA",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2634,
+    "usd": 0.00029439,
+    "seconds": 18.5984,
+    "parallel": 11.1879,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "C",
+      "B",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 8,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "DACA",
+    "answer": "A",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 680,
+    "usd": 9.574e-05,
+    "seconds": 7.2172,
+    "parallel": 3.4949,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "D",
+      "A",
+      "C",
+      "A"
+    ]
+  },
+  {
+    "case": 8,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "DDAD",
+    "answer": "D",
+    "correct": 0,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2266,
+    "usd": 0.00026434,
+    "seconds": 17.6926,
+    "parallel": 9.5588,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        3,
+        2
+      ],
+      "1": [
+        0,
+        3
+      ],
+      "2": [
+        3,
+        0
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "initial": [
+      "D",
+      "A",
+      "C",
+      "A"
+    ]
+  },
+  {
+    "case": 8,
+    "mode": "full",
+    "truth": "A",
+    "votes": "DDAA",
+    "answer": "D",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2794,
+    "usd": 0.000318155,
+    "seconds": 20.3302,
+    "parallel": 10.9069,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "D",
+      "A",
+      "C",
+      "A"
+    ]
+  },
+  {
+    "case": 9,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "ADDC",
+    "answer": "D",
+    "correct": 0,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 665,
+    "usd": 8.178e-05,
+    "seconds": 7.9197,
+    "parallel": 4.5173,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "A",
+      "D",
+      "D",
+      "C"
+    ]
+  },
+  {
+    "case": 9,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "ADDA",
+    "answer": "A",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2294,
+    "usd": 0.000282095,
+    "seconds": 17.6452,
+    "parallel": 10.3122,
+    "changed": 1,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        3,
+        1
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        1,
+        3
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "initial": [
+      "A",
+      "D",
+      "D",
+      "C"
+    ]
+  },
+  {
+    "case": 9,
+    "mode": "full",
+    "truth": "A",
+    "votes": "DDDD",
+    "answer": "D",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2682,
+    "usd": 0.000329925,
+    "seconds": 19.3868,
+    "parallel": 11.6086,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "A",
+      "D",
+      "D",
+      "C"
+    ]
+  },
+  {
+    "case": 10,
+    "mode": "independent",
+    "truth": "D",
+    "votes": "DDAA",
+    "answer": "D",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 645,
+    "usd": 7.23e-05,
+    "seconds": 9.5842,
+    "parallel": 4.1481,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "D",
+      "D",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 10,
+    "mode": "sparse",
+    "truth": "D",
+    "votes": "DDAA",
+    "answer": "D",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2194,
+    "usd": 0.000238264,
+    "seconds": 20.5945,
+    "parallel": 9.0467,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        1
+      ],
+      "1": [
+        0,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "D",
+      "D",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 10,
+    "mode": "full",
+    "truth": "D",
+    "votes": "DDDD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2569,
+    "usd": 0.000268155,
+    "seconds": 22.0677,
+    "parallel": 11.6816,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "D",
+      "D",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 11,
+    "mode": "independent",
+    "truth": "C",
+    "votes": "CCAB",
+    "answer": "C",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 616,
+    "usd": 6.577e-05,
+    "seconds": 5.7352,
+    "parallel": 2.3426,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "C",
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 11,
+    "mode": "sparse",
+    "truth": "C",
+    "votes": "CCBC",
+    "answer": "C",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2211,
+    "usd": 0.00025546,
+    "seconds": 15.7814,
+    "parallel": 8.209,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        3
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "C",
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 11,
+    "mode": "full",
+    "truth": "C",
+    "votes": "BCCC",
+    "answer": "C",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2545,
+    "usd": 0.00028662,
+    "seconds": 18.0396,
+    "parallel": 6.9388,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "C",
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 12,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "ACCB",
+    "answer": "C",
+    "correct": 0,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 632,
+    "usd": 6.993e-05,
+    "seconds": 4.5673,
+    "parallel": 1.4812,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "A",
+      "C",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "case": 12,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "BACA",
+    "answer": "A",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2181,
+    "usd": 0.000277815,
+    "seconds": 19.8787,
+    "parallel": 11.6621,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        3
+      ],
+      "1": [
+        0,
+        3
+      ],
+      "2": [
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "initial": [
+      "A",
+      "C",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "case": 12,
+    "mode": "full",
+    "truth": "A",
+    "votes": "CAAC",
+    "answer": "A",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2680,
+    "usd": 0.00030929,
+    "seconds": 19.0081,
+    "parallel": 8.4659,
+    "changed": 4,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "A",
+      "C",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "case": 13,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "BDAA",
+    "answer": "A",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 645,
+    "usd": 7.4136e-05,
+    "seconds": 5.6873,
+    "parallel": 2.1871,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "D",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 13,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "AABA",
+    "answer": "A",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2116,
+    "usd": 0.000231016,
+    "seconds": 11.6898,
+    "parallel": 3.8954,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        3
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        1,
+        0
+      ],
+      "3": [
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "D",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 13,
+    "mode": "full",
+    "truth": "A",
+    "votes": "DBAB",
+    "answer": "B",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2671,
+    "usd": 0.000297326,
+    "seconds": 19.119,
+    "parallel": 9.6171,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "D",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "case": 14,
+    "mode": "independent",
+    "truth": "D",
+    "votes": "CDBA",
+    "answer": "B",
+    "correct": 0,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 642,
+    "usd": 7.254e-05,
+    "seconds": 6.1337,
+    "parallel": 2.5528,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "case": 14,
+    "mode": "sparse",
+    "truth": "D",
+    "votes": "BAAD",
+    "answer": "A",
+    "correct": 0,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2230,
+    "usd": 0.00024074,
+    "seconds": 15.6545,
+    "parallel": 7.3282,
+    "changed": 4,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        3,
+        0
+      ],
+      "3": [
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "case": 14,
+    "mode": "full",
+    "truth": "D",
+    "votes": "DCAC",
+    "answer": "C",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2587,
+    "usd": 0.000313975,
+    "seconds": 17.4788,
+    "parallel": 7.2153,
+    "changed": 4,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "case": 15,
+    "mode": "independent",
+    "truth": "D",
+    "votes": "CDAD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 632,
+    "usd": 7.6675e-05,
+    "seconds": 4.3216,
+    "parallel": 1.4304,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "C",
+      "D",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "case": 15,
+    "mode": "sparse",
+    "truth": "D",
+    "votes": "DDAD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2252,
+    "usd": 0.00026135,
+    "seconds": 14.192,
+    "parallel": 6.8212,
+    "changed": 1,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        1
+      ],
+      "1": [
+        3,
+        0
+      ],
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        1,
+        0
+      ]
+    },
+    "initial": [
+      "C",
+      "D",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "case": 15,
+    "mode": "full",
+    "truth": "D",
+    "votes": "DDDC",
+    "answer": "D",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2545,
+    "usd": 0.000286975,
+    "seconds": 15.6188,
+    "parallel": 8.5005,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "C",
+      "D",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "case": 16,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "ACAB",
+    "answer": "A",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 634,
+    "usd": 7.342e-05,
+    "seconds": 8.5725,
+    "parallel": 2.9205,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "A",
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 16,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "DBBA",
+    "answer": "B",
+    "correct": 0,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2262,
+    "usd": 0.000272187,
+    "seconds": 17.9992,
+    "parallel": 7.8424,
+    "changed": 4,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        1,
+        3
+      ],
+      "3": [
+        2,
+        0
+      ]
+    },
+    "initial": [
+      "A",
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 16,
+    "mode": "full",
+    "truth": "A",
+    "votes": "AAAA",
+    "answer": "A",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2519,
+    "usd": 0.00029016,
+    "seconds": 19.6929,
+    "parallel": 9.6614,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "A",
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 17,
+    "mode": "independent",
+    "truth": "D",
+    "votes": "BDCD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 602,
+    "usd": 7.596e-05,
+    "seconds": 3.6429,
+    "parallel": 1.2725,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "D",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "case": 17,
+    "mode": "sparse",
+    "truth": "D",
+    "votes": "DDBD",
+    "answer": "D",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2219,
+    "usd": 0.000266356,
+    "seconds": 11.1839,
+    "parallel": 4.2881,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        1
+      ],
+      "1": [
+        2,
+        3
+      ],
+      "2": [
+        1,
+        0
+      ],
+      "3": [
+        2,
+        1
+      ]
+    },
+    "initial": [
+      "B",
+      "D",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "case": 17,
+    "mode": "full",
+    "truth": "D",
+    "votes": "DBDB",
+    "answer": "B",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2449,
+    "usd": 0.000304383,
+    "seconds": 20.3304,
+    "parallel": 11.0937,
+    "changed": 4,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "D",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "case": 18,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "BCBA",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 674,
+    "usd": 8.675e-05,
+    "seconds": 5.07,
+    "parallel": 2.0017,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "C",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "case": 18,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "BBAB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2363,
+    "usd": 0.000255165,
+    "seconds": 13.5664,
+    "parallel": 5.6499,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        1
+      ],
+      "1": [
+        0,
+        2
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        2,
+        1
+      ]
+    },
+    "initial": [
+      "B",
+      "C",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "case": 18,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BBBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2568,
+    "usd": 0.00027877,
+    "seconds": 11.192,
+    "parallel": 4.1035,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "C",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "case": 19,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "BBAD",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 634,
+    "usd": 7.123e-05,
+    "seconds": 5.2439,
+    "parallel": 1.849,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "B",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "case": 19,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "BBBA",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2260,
+    "usd": 0.000261223,
+    "seconds": 15.9583,
+    "parallel": 5.9704,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        0
+      ],
+      "2": [
+        0,
+        3
+      ],
+      "3": [
+        2,
+        0
+      ]
+    },
+    "initial": [
+      "B",
+      "B",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "case": 19,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BBBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2502,
+    "usd": 0.000322955,
+    "seconds": 12.1877,
+    "parallel": 5.0707,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "B",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "case": 20,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "DAAB",
+    "answer": "A",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 639,
+    "usd": 8.429e-05,
+    "seconds": 4.8764,
+    "parallel": 1.6778,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "D",
+      "A",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 20,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "ADBD",
+    "answer": "D",
+    "correct": 0,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2377,
+    "usd": 0.000282711,
+    "seconds": 18.098,
+    "parallel": 7.9549,
+    "changed": 4,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        1
+      ],
+      "1": [
+        3,
+        0
+      ],
+      "2": [
+        3,
+        0
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "initial": [
+      "D",
+      "A",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 20,
+    "mode": "full",
+    "truth": "A",
+    "votes": "DDDD",
+    "answer": "D",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2687,
+    "usd": 0.000332185,
+    "seconds": 15.0397,
+    "parallel": 5.6985,
+    "changed": 3,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "D",
+      "A",
+      "A",
+      "B"
+    ]
+  },
+  {
+    "case": 21,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "CDDB",
+    "answer": "D",
+    "correct": 0,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 641,
+    "usd": 8.0855e-05,
+    "seconds": 5.18,
+    "parallel": 1.3914,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "C",
+      "D",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 21,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "BDDC",
+    "answer": "D",
+    "correct": 0,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2306,
+    "usd": 0.0002657,
+    "seconds": 19.2683,
+    "parallel": 8.6216,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        3
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        0
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "initial": [
+      "C",
+      "D",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 21,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BDDC",
+    "answer": "D",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2564,
+    "usd": 0.0003484,
+    "seconds": 18.4244,
+    "parallel": 10.2086,
+    "changed": 2,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "C",
+      "D",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "case": 22,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "BBAC",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 615,
+    "usd": 7.705e-05,
+    "seconds": 4.9867,
+    "parallel": 2.1063,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "B",
+      "A",
+      "C"
+    ]
+  },
+  {
+    "case": 22,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "BBBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2198,
+    "usd": 0.000272825,
+    "seconds": 13.7216,
+    "parallel": 6.6708,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        2,
+        1
+      ],
+      "1": [
+        0,
+        2
+      ],
+      "2": [
+        0,
+        3
+      ],
+      "3": [
+        2,
+        1
+      ]
+    },
+    "initial": [
+      "B",
+      "B",
+      "A",
+      "C"
+    ]
+  },
+  {
+    "case": 22,
+    "mode": "full",
+    "truth": "B",
+    "votes": "BBBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2422,
+    "usd": 0.000282565,
+    "seconds": 12.364,
+    "parallel": 5.658,
+    "changed": 2,
+    "unanimous": 1,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "B",
+      "A",
+      "C"
+    ]
+  },
+  {
+    "case": 23,
+    "mode": "independent",
+    "truth": "B",
+    "votes": "BBDA",
+    "answer": "B",
+    "correct": 1,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 668,
+    "usd": 8.6585e-05,
+    "seconds": 7.0963,
+    "parallel": 3.4044,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "B",
+      "D",
+      "A"
+    ]
+  },
+  {
+    "case": 23,
+    "mode": "sparse",
+    "truth": "B",
+    "votes": "DBBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2212,
+    "usd": 0.0002754,
+    "seconds": 13.6292,
+    "parallel": 5.7597,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        2,
+        3
+      ],
+      "1": [
+        2,
+        0
+      ],
+      "2": [
+        0,
+        3
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "B",
+      "D",
+      "A"
+    ]
+  },
+  {
+    "case": 23,
+    "mode": "full",
+    "truth": "B",
+    "votes": "DBBB",
+    "answer": "B",
+    "correct": 1,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2636,
+    "usd": 0.000317165,
+    "seconds": 15.0346,
+    "parallel": 6.3607,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "B",
+      "D",
+      "A"
+    ]
+  },
+  {
+    "case": 24,
+    "mode": "independent",
+    "truth": "A",
+    "votes": "BADD",
+    "answer": "D",
+    "correct": 0,
+    "messages": 0,
+    "calls": 4,
+    "tokens": 654,
+    "usd": 8.5305e-05,
+    "seconds": 4.9512,
+    "parallel": 1.8522,
+    "changed": 0,
+    "unanimous": 0,
+    "senders": {},
+    "initial": [
+      "B",
+      "A",
+      "D",
+      "D"
+    ]
+  },
+  {
+    "case": 24,
+    "mode": "sparse",
+    "truth": "A",
+    "votes": "ABDB",
+    "answer": "B",
+    "correct": 0,
+    "messages": 8,
+    "calls": 8,
+    "tokens": 2221,
+    "usd": 0.000252505,
+    "seconds": 18.6568,
+    "parallel": 10.6651,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        3
+      ],
+      "1": [
+        0,
+        3
+      ],
+      "2": [
+        3,
+        0
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "initial": [
+      "B",
+      "A",
+      "D",
+      "D"
+    ]
+  },
+  {
+    "case": 24,
+    "mode": "full",
+    "truth": "A",
+    "votes": "DBDB",
+    "answer": "D",
+    "correct": 0,
+    "messages": 12,
+    "calls": 8,
+    "tokens": 2570,
+    "usd": 0.00028475,
+    "seconds": 18.5443,
+    "parallel": 10.8012,
+    "changed": 3,
+    "unanimous": 0,
+    "senders": {
+      "0": [
+        1,
+        2,
+        3
+      ],
+      "1": [
+        0,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        3
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ]
+    },
+    "initial": [
+      "B",
+      "A",
+      "D",
+      "D"
+    ]
+  }
+]
